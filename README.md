@@ -42,8 +42,6 @@ A PHP project focused on Create, Read, Update and Delete operations.
 
 "Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=vadheraakash26&layout=compact&theme=tokyonight)
 
----
-
 🤝 Connect With Me
 
 - GitHub: "@vadheraakash26" (https://github.com/vadheraakash26)
