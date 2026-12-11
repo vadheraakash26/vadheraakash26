@@ -44,9 +44,8 @@ A PHP project focused on Create, Read, Update and Delete operations.
 
 🤝 Connect With Me
 
-- GitHub: "@vadheraakash26" (https://github.com/vadheraakash26)
-
----
+- 🐙 GitHub: "@vadheraakash26" (https://github.com/vadheraakash26)
+- 💼 LinkedIn: "Aakash Vadher" (https://www.linkedin.com/in/aakash-vadher-a68630379/)
 
 ⭐ Thanks for visiting my profile!
 
