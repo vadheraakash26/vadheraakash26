@@ -18,8 +18,9 @@ Welcome to my GitHub profile! I'm passionate about web development and love buil
 🛠️ Technologies & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,php,mysql,git,github,vscode" alt="My Skills"/>
-</p>📂 My Projects
+  <img src="https://skillicons.dev/icons?i=html,css,php,mysql,js,git,github,vscode" />
+</p>
+📂 My Projects
 
 🍔 My Website Food
 
